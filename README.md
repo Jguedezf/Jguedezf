@@ -35,7 +35,7 @@ I am a practicing <b>Lawyer</b> with extensive experience in the Banking and Ins
 | **NexusCrawlerApp** | Web crawling & Data flow. | Repository Management |
 | **WebBrowserSimulator** | Simulation & Applied DS. | Repository Management |
 | **DamasGame** | Logic-based game development. | Core Development |
-| **Sorting Algorithms** | C++ Memory & Efficiency. | Author |
+| **Sorting Algorithms** | C++ Memory & Efficiency.
 
 ---
 
